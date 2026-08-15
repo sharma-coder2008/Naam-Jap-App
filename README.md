@@ -15,7 +15,7 @@ Ever lost track of your count while doing Naam Jap? This app solves that exact p
 - **108 completion detection** — automatically shows a congratulatory message once you hit 108
 - **Post-session mood tracker** — rate how you feel after your session using an emoji meter (😔 to 😊)
 - **Dynamic styling** — sections get styled on the fly using JS as you progress through the app
-- **Simple reset flow** — refresh the page to start a new session
+- **Reset button** — restart your session anytime without refreshing the page (requires rating your mood first, so no feedback gets skipped)
 
 ## 🛠️ Built With
 
@@ -47,12 +47,12 @@ Ever lost track of your count while doing Naam Jap? This app solves that exact p
 This project helped me practice:
 - DOM manipulation (`getElementById`, `innerText`, dynamic styling via JS)
 - Event listeners and conditional logic
-- Building reusable functions (`design()` for consistent section styling)
+- Building reusable functions (`design()` / `removeDesign()` for consistent, reversible section styling)
 - Basic form validation
+- Proper state reset — resetting values and styles instead of removing DOM elements, so everything stays reusable
 
 ## 🔮 Future Improvements
 
-- [ ] Add a dedicated Reset button (without needing a page refresh)
 - [ ] Save progress using `localStorage` so refresh doesn't lose count
 - [ ] Refactor emoji button logic using an array + loop for cleaner code
 - [ ] Add sound/vibration feedback on each count
