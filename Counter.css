@@ -5,7 +5,8 @@
     box-sizing: border-box;
 }
   
-body {
+body 
+{
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
     line-height: 1.6;
     padding: 20px;
@@ -97,12 +98,6 @@ header, #intro {
     font-size: 23px;
     color: black;
     margin-bottom: 15px;
-}
-
-#reset { 
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 15px;
-    color: black;
 }
 
 #mood-review { 
