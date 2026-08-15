@@ -1,0 +1,125 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+  
+h1 {
+    color: rgb(237, 11, 11);
+    margin-bottom: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 60px;
+    text-decoration: underline double 2px black;
+}
+
+h3 { 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 35px;
+    color: black;
+}
+  
+p {
+    color: black;
+}
+
+#icon { 
+    border: 4px solid black;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+header, #intro {
+    text-align: center;
+    border: 4px solid black;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background: linear-gradient(rgb(98, 220, 45), rgb(3, 150, 229));
+}
+
+#intro { 
+    margin-top: 40px;
+}
+
+#name {
+    width: 280px;
+    height: 60px;
+    border: 4px solid black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: x-large;
+}
+
+.button { 
+    
+    background-color: rgb(220, 17, 156);
+    font-family: cursive;
+    font-size: 30px;
+    padding-left: 2%;
+    padding-right: 2%;
+    border-radius: 50%;
+}
+
+#heading { 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+#start-msg, #counting { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+#counting {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+#final-msg, #msg { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+#reset { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: black;
+}
+
+#mood-review { 
+    font-family: monospace;
+    font-size: 18px;
+    color: black;
+}
+
+.emoji-buttons { 
+    font-family: cursive;
+    font-size: 30px;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+#selected-emoji { 
+    font-size: 37px;
+    padding-left: 2%;
+    padding-right: 2%;
+}
