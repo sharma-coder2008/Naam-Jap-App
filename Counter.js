@@ -32,6 +32,27 @@ function design(sectionId)
     sectionId.style.marginTop = "40px";
 }
 
+function removeDesign(sectionId)
+{
+    sectionId.style.border = "";
+    sectionId.style.background = "";
+    sectionId.style.paddingTop = "";
+    sectionId.style.paddingBottom = "";
+    sectionId.style.paddingLeft = "";
+    sectionId.style.paddingRight = "";
+    sectionId.style.textAlign = "";
+    sectionId.style.marginTop = "";
+}
+
+function removeEmoji()
+{
+    emoji1.innerText = "";
+    emoji2.innerText = "";
+    emoji3.innerText = "";
+    emoji4.innerText = "";
+    emoji5.innerText = "";
+}
+
 submitButton.addEventListener("click", function() {
     if(name.value == "")
     {
@@ -61,10 +82,11 @@ countButton.addEventListener("click",function() {
     {
         //Texts to be displayed in counting sections
         finalMsg.innerText = "Congrats!!! Wooo Hooo You did it correctly, You accurately recited the holy name";
-        reset.innerText = "Note : In order to restart just refresh the page";
+        reset.innerText = "Restart";
 
         //Texts to be displayed in footer section
         design(endingSection);
+        
         msg.innerText = "How is your mood after being spiritual? Rate your Mood: \n Based on the emoji meter given below";
         emoji1.innerText = "😔";
         emoji2.innerText = "😞";
@@ -75,51 +97,54 @@ countButton.addEventListener("click",function() {
 });
 
 emoji1.addEventListener("click", function() { 
-    emoji1.remove();
-    emoji2.remove();
-    emoji3.remove();
-    emoji4.remove();
-    emoji5.remove();
+    removeEmoji();
     selectedEmoji.innerText = "😔";
     moodReview.innerText  = "Ohh What Happened? I am sorry you didn't found it useful.";
 });
 
 emoji2.addEventListener("click", function() {
-    emoji1.remove();
-    emoji2.remove();
-    emoji3.remove();
-    emoji4.remove();
-    emoji5.remove();
+    removeEmoji();
     selectedEmoji.innerText = "😞";
     moodReview.innerText  = "Ohh What Happened? I am sorry you didn't found it useful.";
 });
 
 emoji3.addEventListener("click", function() { 
-    emoji1.remove();
-    emoji2.remove();
-    emoji3.remove();
-    emoji4.remove();
-    emoji5.remove();
+    removeEmoji();
     selectedEmoji.innerText = "🙂";
     moodReview.innerText  = "Ohh Okk Thanks for the rating.";
 });
 
 emoji4.addEventListener("click", function() { 
-    emoji1.remove();
-    emoji2.remove();
-    emoji3.remove();
-    emoji4.remove();
-    emoji5.remove();
+    removeEmoji();
     selectedEmoji.innerText = "😇";
     moodReview.innerText  = "Great!!! I am glad I am able to make your mood nice!";
 });
 
 emoji5.addEventListener("click", function() { 
-    emoji1.remove();
-    emoji2.remove();
-    emoji3.remove();
-    emoji4.remove();
-    emoji5.remove();
+    removeEmoji();
     selectedEmoji.innerText = "😊";
     moodReview.innerText  = "Great!!! I am glad I am able to make your mood nice!";
+});
+
+reset.addEventListener("click", function() {
+    if(selectedEmoji.innerText == "")
+    {
+        alert("Select a valid rating first!!!");
+    }
+    else
+    {
+        ctr = 0;
+        heading.innerText = "";
+        startMsg.innerText = "";
+        countButton.innerText = "";
+        counting.innerText = "";
+        reset.innerText = "";
+        finalMsg.innerText = "";
+        msg.innerText = "";
+        selectedEmoji.innerText = "";
+        moodReview.innerText  = "";
+        removeEmoji();
+        removeDesign(countingSection);
+        removeDesign(endingSection);
+    }
 });
